@@ -1,0 +1,6 @@
+{
+  "name": "Eye webstudio",
+  "description": "Web and mobile application development studio led by Harshvardhan Bairagi. Modern UI engineering, sub-second performance, interactive case studies, and client testimonials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
